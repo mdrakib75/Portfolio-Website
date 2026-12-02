@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <title>Rakib | Full-Stack Developer</title>
+    <meta
+      name="description"
+      content="Portfolio of Rakib, a full-stack developer who builds REST APIs, database-backed web apps and clean React interfaces."
+    />
+    <meta name="author" content="Rakib" />
+    <meta name="theme-color" content="#f4f6f3" />
+
+    <!-- Apply the saved (or system) theme before the page paints, so there is no flash. -->
+    <script>
+      ;(function () {
+        try {
+          var saved = localStorage.getItem('theme')
+          var dark = saved
+            ? saved === 'dark'
+            : window.matchMedia('(prefers-color-scheme: dark)').matches
+          document.documentElement.classList.toggle('dark', dark)
+          document.documentElement.style.colorScheme = dark ? 'dark' : 'light'
+          document
+            .querySelector('meta[name="theme-color"]')
+            .setAttribute('content', dark ? '#0d151b' : '#f4f6f3')
+        } catch (error) {
+          /* Storage unavailable: keep the light theme. */
+        }
+      })()
+    </script>
+
+    <!-- Social sharing (Open Graph) -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Rakib | Full-Stack Developer" />
+    <meta
+      property="og:description"
+      content="REST APIs, database design and clean React interfaces. See my projects and get in touch."
+    />
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Figtree:wght@400..700&family=JetBrains+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
